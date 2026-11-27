@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 設定資料來源
 description: 瞭解如何設定歷程簡單使用案例的資料來源
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 31%
+source-wordcount: '195'
+ht-degree: 32%
 ---
 # 設定資料來源{#concept_ax3_bcy_w2b}
 
@@ -39,7 +40,7 @@ ht-degree: 31%
 如需資料來源組態的詳細資訊，請參閱[此頁面](../datasource/about-data-sources.md)。
 
 1. 在功能表窗格中，選取&#x200B;**[!UICONTROL Admin]**。 在&#x200B;**[!UICONTROL Data sources]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL Manage]**。
-1. 選取內建的Adobe Experience Platform資料來源。
+1. Select是內建的Adobe Experience Platform資料來源。
 
    ![](../assets/journey23.png)
 

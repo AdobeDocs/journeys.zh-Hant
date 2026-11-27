@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 善用客戶AI分數
 description: 善用客戶AI分數
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '162'
+source-wordcount: '163'
 ht-degree: 34%
 ---
 # 善用客戶 AI {#customer-ai}
@@ -34,7 +35,7 @@ ht-degree: 34%
 >_本文件指的是已由 Journey Optimizer 取代的舊版 Journey Orchestration 資料。 如果您對 Journey Orchestration 或 Journey Optimizer 的存取權有任何疑問，請聯絡您的帳戶團隊。_
 
 
-Customer AI是Intelligent Services的一部分。 這有助於預測客戶可能會做什麼。 請參閱[檔案](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html?lang=zh-Hant)。
+Customer AI是Intelligent Services的一部分。 這有助於預測客戶可能會做什麼。 請參閱[檔案](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/customer-ai/overview.html)。
 
 Customer AI可讓品牌建立流失率或轉換機器學習型分數，這些分數將在Adobe Experience Platform設定檔（即時客戶設定檔）中作為設定檔屬性提供。
 

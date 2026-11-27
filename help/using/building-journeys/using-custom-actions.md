@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 使用自訂動作
 description: 瞭解動作活動
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9996d1eb-ddef-46dd-aaa9-c37fa9deb2f9
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '306'
+source-wordcount: '307'
 ht-degree: 26%
-
 ---
-
 # 使用自訂動作 {#section_f2c_hbg_nhb}
 
 
@@ -57,12 +56,12 @@ ht-degree: 26%
 
 必要時，請指定動態標頭欄位的值：
 
-1. 選取歷程中的自訂動作。
+1. Select歷程中的自訂動作。
 1. 在設定窗格中，按一下&#x200B;**[!UICONTROL URL Configuration]**&#x200B;區段中標題欄位旁的鉛筆圖示。
 
    ![](../assets/journey-dynamicheaderfield.png)
 
-1. 選取欄位並按一下&#x200B;**[!UICONTROL OK]**。
+1. Select欄位並按一下&#x200B;**[!UICONTROL OK]**。
 
 ## 動作引數
 

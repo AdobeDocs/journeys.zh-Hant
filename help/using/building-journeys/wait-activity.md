@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 等待活動
 description: 瞭解等待活動
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 819ff3c3-0e3e-4d86-b5d2-10c5b10d19e6
-source-git-commit: 58514d6757f9705f5baa71cfbbe0bdfe65c8e16c
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '421'
+source-wordcount: '422'
 ht-degree: 19%
-
 ---
-
 # 等待活動{#section_rlm_nft_dgb}
 
 
@@ -45,7 +44,7 @@ ht-degree: 19%
 
 ## 持續時間等待{#duration}
 
-選取下一個活動執行前等待的持續時間。
+Select下個活動執行前的等待持續時間。
 
 ![](../assets/journey55.png)
 

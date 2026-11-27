@@ -5,9 +5,10 @@ description: 瞭解如何在歷程中運用疲勞分數
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="舊版" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '263'
 ht-degree: 7%
 ---
 
@@ -17,7 +18,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->預測性疲勞分數功能僅適用於使用[Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html?lang=zh-Hant)的客戶。
+>預測性疲勞分數功能僅適用於使用[Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html)的客戶。
 
 ## 設定事件 {#section_ptb_ws1_ffb}
 
@@ -28,7 +29,7 @@ ht-degree: 7%
 執行以下步驟，在內建資料來源中選取疲勞分數欄位：
 
 1. 在功能表窗格中，選取&#x200B;**[!UICONTROL Admin]**。 在&#x200B;**[!UICONTROL Data sources]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL Manage]**。
-1. 選取內建的Adobe Experience Platform資料來源。
+1. Select是內建的Adobe Experience Platform資料來源。
 
    ![](../assets/journey23.png)
 

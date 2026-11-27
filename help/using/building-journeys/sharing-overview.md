@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 歷程步驟分享概觀
 description: 歷程步驟分享概觀
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 95ca5fdb-38b7-47a0-b1a9-b1b26bf8e5f5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '546'
+source-wordcount: '547'
 ht-degree: 15%
-
 ---
-
 # 歷程步驟分享概觀{#sharing-overview}
 
 
@@ -70,4 +69,4 @@ Journey Orchestration步驟事件可以連結到[Adobe Customer Journey Analytic
 
 * Customer Journey Analytics會擷取「歷程步驟事件」資料集。
 * 關聯的「Journey Orchestration的歷程步驟事件結構描述」中的&#x200B;**profileID**&#x200B;欄位定義為身分欄位。 在Customer Journey Analytics中，您可以將此資料集連結至與人員型識別碼具有相同值的任何其他資料集。
-* 如果您想要在Customer Journey Analytics中使用此資料集，如需進行跨管道歷程分析，請參閱此[檔案](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html?lang=zh-Hant)。
+* 如果您想要在Customer Journey Analytics中使用此資料集，如需進行跨管道歷程分析，請參閱此[檔案](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html)。

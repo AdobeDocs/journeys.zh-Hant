@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 疑難排解
 description: 進一步瞭解疑難排解
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1092'
 ht-degree: 85%
 ---
 # 疑難排解{#concept_nlv_bcv_2fb}
@@ -67,7 +68,7 @@ ht-degree: 85%
 
 您可以檢查您透過這些工具傳送的 API 呼叫是否已正確傳送。 如果您收到錯誤，則表示您的呼叫發生問題。 再次檢查有效負載、標題（特別是組織 Id）和目的地 URL。 您可以諮詢管理員哪個是要點擊的正確 URL。
 
-不會直接將事件從來源推播至 [!DNL Journey Orchestration]。 事實上，[!DNL Journey Orchestration]會仰賴Adobe Experience Platform的串流獲取API。 因此，如果發生事件相關問題，您可以參閱[此頁面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html?lang=zh-Hant)，以疑難排解串流獲取API。
+不會直接將事件從來源推播至 [!DNL Journey Orchestration]。 事實上，[!DNL Journey Orchestration]會仰賴Adobe Experience Platform的串流獲取API。 因此，如果發生事件相關問題，您可以參閱[此頁面](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html)，以疑難排解串流獲取API。
 
 ## 檢查是否有人進入歷程{#section_x4v_zzs_dgb}
 

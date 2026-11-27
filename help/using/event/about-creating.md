@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 建立事件
 description: 瞭解如何建立事件
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '602'
+source-wordcount: '603'
 ht-degree: 60%
 ---
 # 建立新事件 {#section_tbk_5qt_pgb}
@@ -65,7 +66,7 @@ ht-degree: 60%
    >
    >當您選取&#x200B;**[!UICONTROL System Generated]**&#x200B;型別時，只有具有eventID型別mixin的結構描述才可使用。 當您選取&#x200B;**[!UICONTROL Rule Based]**&#x200B;型別時，所有體驗事件結構描述都可使用。
 
-1. 對於規則型事件，請在&#x200B;**[!UICONTROL Event ID condition]**&#x200B;欄位內按一下。 使用簡單運算式編輯器，定義系統將使用的條件，以識別將觸發您歷程的事件。
+1. 對於規則型事件，請在&#x200B;**[!UICONTROL Event ID condition]**欄位內按一下。 使用簡單運算式編輯器，定義系統將使用的條件，以識別將觸發您歷程的事件。
    ![](../assets/alpha-event6.png)
 
    在我們的範例中，我們根據設定檔的城市來撰寫條件。 這表示每當系統收到符合此條件（**[!UICONTROL City]**&#x200B;欄位和&#x200B;**[!UICONTROL Paris]**&#x200B;值）的事件時，都會將其傳遞至Journey Orchestration。

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: URL 組態
 description: 瞭解URL設定
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '386'
 ht-degree: 16%
 ---
 # URL 組態 {#concept_gbg_1f1_2gb}
@@ -55,7 +56,7 @@ ht-degree: 16%
    >
    >定義自訂動作時只允許預設連線埠：80用於http，443用於https。
 
-1. 選取呼叫&#x200B;**[!UICONTROL Method]**：可以是&#x200B;**[!UICONTROL POST]**&#x200B;或&#x200B;**[!UICONTROL PUT]**。
+1. 呼叫&#x200B;**[!UICONTROL Method]**&#x200B;的Select：可以是&#x200B;**[!UICONTROL POST]**&#x200B;或&#x200B;**[!UICONTROL PUT]**。
 1. 在&#x200B;**[!UICONTROL Headers]**&#x200B;區段中，定義要傳送至外部服務的要求訊息的HTTP標頭：
    1. 若要新增標頭欄位，請按一下&#x200B;**[!UICONTROL Add a header field]**。
    1. 輸入頁首欄位的鍵。

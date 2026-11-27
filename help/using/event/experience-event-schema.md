@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 關於Journey Orchestration事件的ExperienceEvent結構
 description: 瞭解適用於Journey Orchestration事件的ExperienceEvent結構描述
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '787'
 ht-degree: 10%
 ---
 # 關於[!DNL Journey Orchestration]事件的ExperienceEvent結構描述
@@ -89,7 +90,7 @@ Adobe Experience Platform 可讓您定義結構描述之間的關係，以便將
 
 >[!NOTE]
 >
->在[Experience Platform檔案](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=zh-Hant)中進一步瞭解結構描述關係。
+>在[Experience Platform檔案](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=en)中進一步瞭解結構描述關係。
 
 在Journey Orchestration中，您可以善用連結表格中的所有欄位：
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 定義事件鍵
 description: 瞭解如何定義事件索引鍵
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '446'
 ht-degree: 16%
 ---
 # 定義事件鍵 {#concept_ond_hqt_52b}
@@ -50,7 +51,7 @@ ht-degree: 16%
 
    ![](../assets/journey16.png)
 
-1. 選取在裝載欄位清單中選為索引鍵的欄位。 您也可以切換至進階運算式編輯器，以建立更複雜的索引鍵（例如，兩個事件欄位的串連）。 請參閱下文，在本節中。
+1. Select此欄位在裝載欄位清單中選為索引鍵。 您也可以切換至進階運算式編輯器，以建立更複雜的索引鍵（例如，兩個事件欄位的串連）。 請參閱下文，在本節中。
 
    ![](../assets/journey20.png)
 

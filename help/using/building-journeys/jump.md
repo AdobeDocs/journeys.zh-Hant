@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 從一個歷程跳到另一個歷程
 description: 從一個歷程跳到另一個歷程
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '748'
-ht-degree: 13%
-
+source-wordcount: '833'
+ht-degree: 12%
 ---
-
 # 從一個歷程跳到另一個歷程 {#jump}
 
 
@@ -82,8 +81,8 @@ ht-degree: 13%
 
    ![](../assets/jump2.png)
 
-1. 在&#x200B;**目標歷程**&#x200B;欄位內按一下。
-清單會顯示草稿、即時或測試模式中的所有歷程版本。使用不同名稱空間或以&#x200B;**區段資格**&#x200B;事件開頭的歷程無法使用。也會篩選掉會建立回圈模式的目標歷程。
+1. 在&#x200B;**目標歷程**欄位內按一下。
+清單會顯示草稿、即時或測試模式中的所有歷程版本。 使用不同名稱空間或以**區段資格**&#x200B;事件開頭的歷程無法使用。 也會篩選掉會建立回圈模式的目標歷程。
 
    ![](../assets/jump3.png)
 
@@ -91,8 +90,8 @@ ht-degree: 13%
    >
    >您可以按一下右側的&#x200B;**開啟目標歷程**&#x200B;圖示，在新的索引標籤中開啟目標歷程。
 
-1. 選取您要跳至的目標歷程。
-**第一個事件**&#x200B;欄位已預先填入目標歷程第一個事件的名稱。如果您的目標歷程包含多個事件，**[!UICONTROL Jump]**&#x200B;僅允許在第一個事件中使用。
+1. Select您要跳至的目標歷程。
+**第一個事件**&#x200B;欄位已預先填入目標歷程第一個事件的名稱。 如果您的目標歷程包含多個事件，**[!UICONTROL Jump]**&#x200B;僅允許在第一個事件中使用。
 
    ![](../assets/jump4.png)
 

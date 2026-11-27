@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 回應事件
 description: 瞭解反應事件
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '475'
+source-wordcount: '476'
 ht-degree: 13%
-
 ---
-
 # 反應事件 {#section_dhx_gss_dgb}
 
 
@@ -48,7 +47,7 @@ ht-degree: 13%
 >
 >反應事件無法追蹤發生在不同歷程的電子郵件、簡訊或推播動作。
 >
->反應事件追蹤「已追蹤」型別連結的點按（請參閱此[頁面](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=zh-Hant#about-tracked-urls)）。 未考慮取消訂閱和映象頁面連結。
+>反應事件追蹤「已追蹤」型別連結的點按（請參閱此[頁面](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls)）。 未考慮取消訂閱和映象頁面連結。
 
 >[!IMPORTANT]
 >

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 關於動作活動
 description: 瞭解動作活動
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5436602f-af7a-41db-8b10-d3d28a6d0cd0
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '231'
+source-wordcount: '232'
 ht-degree: 44%
-
 ---
-
 # 關於動作活動 {#concept_hbj_hrt_52b}
 
 

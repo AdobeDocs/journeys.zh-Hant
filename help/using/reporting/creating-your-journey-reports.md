@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 建立您的歷程報告
 description: 瞭解如何建立您的歷程報告
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '886'
+source-wordcount: '887'
 ht-degree: 8%
 ---
 # 建立您的歷程報告 {#concept_rfj_wpt_52b}
@@ -46,7 +47,7 @@ ht-degree: 8%
 
 1. 在頂端功能表中，按一下 **[!UICONTROL Home]** 索引標籤。
 
-1. 選取您要報告的歷程。
+1. Select您要報告的歷程。
 
    請注意，您也可以在歷程清單中暫留在歷程上時，按一下&#x200B;**報告**&#x200B;來存取報告。
 
@@ -124,7 +125,7 @@ ht-degree: 8%
    * **[!UICONTROL Background]**：可讓您顯示或隱藏儲存格中的水準進度列。
    * **[!UICONTROL Include retries]**：可讓您在結果中包含重試。 這僅適用於&#x200B;**[!UICONTROL Sent]**&#x200B;和&#x200B;**[!UICONTROL Bounces + Errors]**。
 
-1. 選取一或多個列，然後按一下&#x200B;**[!UICONTROL Visualize]**&#x200B;圖示。 視覺效果會新增，以反映您選取的列。
+1. Select一或多個列，然後按一下「**[!UICONTROL Visualize]**」圖示。 視覺效果會新增，以反映您選取的列。
 
    ![](../assets/dynamic_report_freeform_5.png)
 
@@ -158,7 +159,7 @@ ht-degree: 8%
 
    ![](../assets/dynamic_report_visualization_1.png)
 
-1. 將視覺效果新增至面板後，報表會自動偵測自由表格中的資料。 選取視覺效果的設定。
+1. 將視覺效果新增至面板後，報表會自動偵測自由表格中的資料。 Select視覺效果的設定。
 1. 如果您有多個自由表格，請在&#x200B;**[!UICONTROL Data Source Settings]**&#x200B;視窗中選擇要新增到圖形中的可用資料來源。 按一下視覺效果標題旁的彩色點，即可使用此視窗。
 
    ![](../assets/dynamic_report_visualization_2.png)

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 關於Campaign v7/v8整合
 description: 瞭解Campaign v7/v8整合
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '506'
-ht-degree: 21%
+source-wordcount: '507'
+ht-degree: 22%
 ---
 # 使用 Adobe Campaign v7/v8 {#integrating-with-adobe-campaign-classic}
 
@@ -56,7 +57,7 @@ Journey Orchestration 與 Campaign 執行個體之間的連線在佈建時由 Ad
 
 ## 先決條件
 
-在Campaign中，您需要建立並發佈交易式訊息及其相關事件。 請參閱[Adobe Campaign檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html?lang=zh-Hant#transactional-messaging)。
+在Campaign中，您需要建立並發佈交易式訊息及其相關事件。 請參閱[Adobe Campaign檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html#transactional-messaging)。
 
 您可以依照以下模式，建置與每則訊息相對應的JSON裝載。 之後，當您在Journey Orchestration中設定動作時，就會貼上此裝載（請參閱下文）
 
