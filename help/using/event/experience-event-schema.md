@@ -3,23 +3,11 @@ product: adobe campaign
 title: 關於Journey Orchestration事件的ExperienceEvent結構
 description: 瞭解適用於Journey Orchestration事件的ExperienceEvent結構描述
 badge: label="舊版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: ffec0d42-8632-4806-97df-da2a2372ca53
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '787'
 ht-degree: 10%
@@ -90,7 +78,7 @@ Adobe Experience Platform 可讓您定義結構描述之間的關係，以便將
 
 >[!NOTE]
 >
->在[Experience Platform檔案](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=zh-Hant)中進一步瞭解結構描述關係。
+>在[Experience Platform檔案](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=en)中進一步瞭解結構描述關係。
 
 在Journey Orchestration中，您可以善用連結表格中的所有欄位：
 

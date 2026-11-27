@@ -3,23 +3,11 @@ product: adobe campaign
 title: 建立事件
 description: 瞭解如何建立事件
 badge: label="舊版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2ae8854a-c3e7-469d-9f89-25b54bc3e894
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '603'
 ht-degree: 60%
@@ -66,7 +54,7 @@ ht-degree: 60%
    >
    >當您選取&#x200B;**[!UICONTROL System Generated]**&#x200B;型別時，只有具有eventID型別mixin的結構描述才可使用。 當您選取&#x200B;**[!UICONTROL Rule Based]**&#x200B;型別時，所有體驗事件結構描述都可使用。
 
-1. 對於規則型事件，請在&#x200B;**[!UICONTROL Event ID condition]**&#x200B;欄位內按一下。 使用簡單運算式編輯器，定義系統將使用的條件，以識別將觸發您歷程的事件。
+1. 對於規則型事件，請在&#x200B;**[!UICONTROL Event ID condition]**欄位內按一下。 使用簡單運算式編輯器，定義系統將使用的條件，以識別將觸發您歷程的事件。
    ![](../assets/alpha-event6.png)
 
    在我們的範例中，我們根據設定檔的城市來撰寫條件。 這表示每當系統收到符合此條件（**[!UICONTROL City]**&#x200B;欄位和&#x200B;**[!UICONTROL Paris]**&#x200B;值）的事件時，都會將其傳遞至Journey Orchestration。

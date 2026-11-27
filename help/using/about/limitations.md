@@ -3,23 +3,11 @@ product: adobe campaign
 title: Journey Orchestration限制
 description: 進一步瞭解Journey Orchestration限制
 badge: label="舊版" type="Informative"
-feature: Journeys
-role: User
-level: Beginner
 exl-id: fef039ae-c04d-4198-a082-4be27710255f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '638'
 ht-degree: 60%
@@ -59,7 +47,6 @@ ht-degree: 60%
 
 * 由於輸送量限制，**區段資格**&#x200B;活動不能與Adobe Campaign Standard異動訊息結合使用。 請參閱[Adobe Campaign Standard產品說明](https://helpx.adobe.com/tw/legal/product-descriptions/campaign-standard.html)。 
  
-
 ## 自訂動作限制
 
 * 自訂動作 URL 不支援動態參數。 
@@ -68,17 +55,14 @@ ht-degree: 60%
 * 不允許IP位址。 
 * 內部Adobe位址(.adobe.) 是不允許的。
  
-
 ## Adobe Campaign動作限制
 
 * 對於特定執行個體，Adobe Campaign Standard交易式訊息每小時最大規模為50,000則訊息。 請參閱[Adobe Campaign Standard產品說明](https://helpx.adobe.com/tw/legal/product-descriptions/campaign-standard.html)。 
  
-
 ## 事件限制
 
 * 對於系統產生的事件，必須先在Journey Orchestration中設定用於啟動客戶歷程的串流資料，才能取得唯一的協調流程ID。 此協調流程 ID 必須附加至傳入 Adobe Experience Platform 的串流裝載。 此限制不適用於規則型事件。
  
-
 ## 資料來源限制
 
 * 可在客戶歷程中利用外部資料來源即時查詢外部資料。 這些來源必須可透過 REST API 使用、支援 JSON 並且能夠處理大量請求。

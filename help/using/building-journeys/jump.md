@@ -3,11 +3,8 @@ product: adobe campaign
 title: 從一個歷程跳到另一個歷程
 description: 從一個歷程跳到另一個歷程
 badge: label="舊版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '833'
 ht-degree: 12%
@@ -81,8 +78,8 @@ ht-degree: 12%
 
    ![](../assets/jump2.png)
 
-1. 在&#x200B;**目標歷程**&#x200B;欄位內按一下。
-清單會顯示草稿、即時或測試模式中的所有歷程版本。 使用不同名稱空間或以&#x200B;**區段資格**&#x200B;事件開頭的歷程無法使用。 也會篩選掉會建立回圈模式的目標歷程。
+1. 在&#x200B;**目標歷程**欄位內按一下。
+清單會顯示草稿、即時或測試模式中的所有歷程版本。 使用不同名稱空間或以**區段資格**&#x200B;事件開頭的歷程無法使用。 也會篩選掉會建立回圈模式的目標歷程。
 
    ![](../assets/jump3.png)
 
