@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 關於歷程建立
 description: 身為企業使用者，了解如何結合活動、協調和行銷活動，以構建歷程。
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '618'
 ht-degree: 28%
-
 ---
-
 # 建立歷程 {#concept_gq5_sqt_52b}
 
 
@@ -24,7 +23,7 @@ ht-degree: 28%
 >_本文件指的是已由 Journey Optimizer 取代的舊版 Journey Orchestration 資料。 如果您對 Journey Orchestration 或 Journey Optimizer 的存取權有任何疑問，請聯絡您的帳戶團隊。_
 
 
-此步驟由&#x200B;**商務使用者**&#x200B;執行。 這是您建立歷程的位置。 結合不同的事件、協調和動作活動，以建立您的多步驟跨管道情境。
+此步驟由&#x200B;**商務使用者**&#x200B;執行。 這是您建立歷程的位置。 結合不同的事件、協調流程和動作活動，以建立您的多步驟跨管道情境。
 
 歷程介面可讓您輕鬆地將活動從調色盤拖放到畫布中。 您還可以按兩下活動以在下一步可用時將其新增到畫布中。 每個活動在流&#39;b5&#39;7b中有特定的角色和位置。 活動會排序。 活動完成後，流程會繼續並處理下一個活動，依此類推。
 

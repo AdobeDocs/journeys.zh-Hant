@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 開始使用
 description: 探索設定歷程協調的主要步驟，並建置您的第一個歷程。
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '381'
 ht-degree: 100%
 ---
 # 開始使用{#concept_y4b_4qt_52b}

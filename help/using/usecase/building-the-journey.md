@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 建立歷程 — 進階
 description: 瞭解如何建立進階的使用案例歷程
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: cca6ed3c-e151-4494-9e2d-9ed504bfc54b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '912'
+source-wordcount: '913'
 ht-degree: 90%
-
 ---
-
 # 建立歷程 {#concept_owm_kdy_w2b}
 
 

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 細分資格篩選事件
 description: 瞭解區段資格事件
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '855'
 ht-degree: 7%
-
 ---
-
 # 細分資格篩選事件 {#segment-qualification}
 
 
@@ -66,7 +65,7 @@ ht-degree: 7%
    >
    >請注意，**[!UICONTROL Enter]**&#x200B;和&#x200B;**[!UICONTROL Exit]**&#x200B;對應至Adobe Experience Platform中的&#x200B;**已實現**&#x200B;和&#x200B;**已退出**&#x200B;區段參與狀態。 如需如何評估區段的詳細資訊，請參閱[Segmentation Service檔案](https://experienceleague.adobe.com/docs/experience-platform/segmentation/tutorials/evaluate-a-segment.html?lang=zh-Hant#interpret-segment-results)。
 
-1. 選取名稱空間。 只有在將事件定位為歷程的第一步時，才需要此專案。
+1. Select名稱空間。 只有在將事件定位為歷程的第一步時，才需要此專案。
 
    ![](../assets/segment7.png)
 

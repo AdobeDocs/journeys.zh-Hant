@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 定義裝載欄位
 description: 瞭解如何定義裝載欄位
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '355'
+source-wordcount: '356'
 ht-degree: 20%
 ---
 # 定義裝載欄位 {#concept_yrw_3qt_52b}
@@ -37,7 +38,7 @@ ht-degree: 20%
 
 裝載定義可讓您選擇系統預期從歷程中的事件接收的資訊，以及識別與事件相關聯之人員的金鑰。 裝載是根據Experience Cloud XDM欄位定義。 如需XDM的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=zh-Hant)。
 
-1. 從清單中選取XDM結構描述，然後按一下「**[!UICONTROL Payload]**」欄位或「**[!UICONTROL Edit]**」圖示。
+1. 從清單中SelectXDM結構描述，然後按一下「**[!UICONTROL Payload]**」欄位或「**[!UICONTROL Edit]**」圖示。
 
    ![](../assets/journey8.png)
 
@@ -49,7 +50,7 @@ ht-degree: 20%
 
    ![](../assets/journey9.png)
 
-1. 選取您預期會從事件接收的欄位。 這些是業務使用者將在歷程中善用的欄位。 它們也必須包含用來識別與事件相關聯之人員的金鑰（請參閱[此頁面](../event/defining-the-event-key.md)）。
+1. Select您預期會從事件接收的欄位。 這些是業務使用者將在歷程中善用的欄位。 它們也必須包含用來識別與事件相關聯之人員的金鑰（請參閱[此頁面](../event/defining-the-event-key.md)）。
 
    ![](../assets/journey10.png)
 

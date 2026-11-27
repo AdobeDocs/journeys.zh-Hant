@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 傳送事件至Journey Orchestration的其他步驟
 description: 瞭解將事件傳送至Journey Orchestration的其他步驟
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '379'
+source-wordcount: '380'
 ht-degree: 17%
 ---
 # 傳送事件給[!DNL Journey Orchestration]的其他步驟 {#concept_xrz_n1q_y2b}
@@ -49,7 +50,7 @@ ht-degree: 17%
 1. 設定對串流獲取API URL的POST API呼叫（稱為入口）。
 1. 使用您從[!DNL Journey Orchestration]複製的裝載，該裝載位於串流獲取API之API呼叫的內文（「資料區段」）中。 如需範例，請參閱下文
 1. 決定從何處取得裝載中出現的所有變數。 範例：如果事件應該要傳達位址，貼上的裝載將會顯示「address」：「string」。 「string」應該取代為會自動填入正確值的變數，也就是傳送訊息對象的電子郵件。 請注意，在裝載預覽的&#x200B;**[!UICONTROL Header]**&#x200B;區段中，我們會自動填入許多預期有助於您工作的值。
-1. 選取「application/json」作為內文型別。
+1. Select &quot;application/json&quot;作為主體型別。
 1. 使用索引鍵「x-gw-ims-org-id」在標題中傳遞您的IMS組織ID。 此值請使用您的IMS組織ID (「XXX@AdobeOrg」)。
 
 以下是串流擷取API事件的範例：

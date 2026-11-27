@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinctWithNull
 description: 瞭解函式distinctWithNull
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: 65a904c1-14ff-42b3-8f03-abb97ef47625
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 5%
-
+source-wordcount: '170'
+ht-degree: 6%
 ---
-
 # distinctWithNull {#distinctWithNull}
 
 傳回給定清單的不同值或物件。 如果清單中至少有一個null專案，則傳回的清單中會出現null專案。

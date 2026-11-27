@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 更新輪廓
 description: 更新輪廓
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: eaf2c795-0920-4b9c-9f06-801e43c1844b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '399'
 ht-degree: 16%
-
 ---
-
 # 更新輪廓 {#update-profile}
 
 
@@ -44,13 +43,13 @@ ht-degree: 16%
 
    ![](../assets/profileupdate0.png)
 
-1. 從清單中選取結構描述。
+1. 從清單中Select結構描述。
 
 1. 按一下&#x200B;**欄位**&#x200B;以選取要更新的欄位。 只能選取一個欄位。
 
    ![](../assets/profileupdate2.png)
 
-1. 從清單中選取資料集。
+1. 從清單中Select資料集。
 
    >[!NOTE]
    >

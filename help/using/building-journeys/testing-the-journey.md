@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 測試歷程
 description: 瞭解歷程測試
+badge: label="舊版" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1641'
+source-wordcount: '1642'
 ht-degree: 10%
-
 ---
-
 # 測試歷程{#testing_the_journey}
 
 
@@ -28,7 +27,7 @@ ht-degree: 10%
 
 您可以使用測試設定檔，在發佈歷程之前測試歷程。 這可讓您分析個人在歷程中的流動方式並在發佈前進行疑難排解。
 
-只有測試輪廓才能進入旅程測試模式。 您可以建立新的測試設定檔，或將現有的設定檔轉換為測試設定檔。 請參閱本[章節](../building-journeys/creating-test-profiles.md)。
+只有測試輪廓才能在測試模式中進入歷程。 您可以建立新的測試設定檔，或將現有的設定檔轉換為測試設定檔。 請參閱本[章節](../building-journeys/creating-test-profiles.md)。
 
 若要使用測試模式，請遵循下列步驟：
 
@@ -146,7 +145,7 @@ curl -X POST \
 >
 >對於預期分項清單的欄位，會顯示下拉式清單。 只要選擇一個可用的值。
 
-如果您的歷程包含多個事件，請使用下拉選單選取一個事件。 然後，對於每個事件，設定傳遞的欄位和事件傳送的執行。 介面可協助您在事件裝載中傳遞正確的資訊，並確保資訊型別正確無誤。 測試模式會儲存最後用於測試工作階段的引數以供稍後使用。
+如果您的歷程包含多個事件，請使用下拉選單選取一個事件。 然後，對於每個事件，設定傳遞的欄位和事件傳送的執行方式。 介面可協助您在事件裝載中傳遞正確的資訊，並確保資訊型別正確無誤。 測試模式會儲存最後用於測試工作階段的引數以供稍後使用。
 
 ![](../assets/journeytest4.png)
 
