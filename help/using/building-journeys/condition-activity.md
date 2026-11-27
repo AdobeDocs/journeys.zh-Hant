@@ -3,11 +3,8 @@ product: adobe campaign
 title: 條件活動
 description: 瞭解條件活動
 badge: label="舊版" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 7b44edbe-9d05-4d67-8a64-2a0a553fcb92
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '892'
 ht-degree: 22%
